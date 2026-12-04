@@ -4,7 +4,7 @@
 
 </div>
 
-i'm andrea yang! i enjoy fun + human-centered tech. curr eecs @ mit.
+i'm andrea! i enjoy fun + human-centered tech. curr eecs @ mit.
 
 :mailbox: reach me:
 
